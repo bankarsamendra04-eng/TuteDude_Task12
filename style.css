@@ -1,0 +1,184 @@
+/* Base reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Header */
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 2rem 0;
+}
+
+.site-header h1 {
+  font-size: 1.85rem;
+  color: #0f172a;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  color: #475569;
+  font-size: 1rem;
+}
+
+/* Main Content */
+.main-content {
+  padding: 2rem 1.25rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.section h2 {
+  font-size: 1.3rem;
+  color: #0f172a;
+  margin-bottom: 0.9rem;
+}
+
+.section h3 {
+  font-size: 1.05rem;
+  color: #0f172a;
+  margin-top: 1.25rem;
+  margin-bottom: 0.6rem;
+}
+
+.section-intro {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+/* Formula */
+.formula-box {
+  background-color: #f0fdfa;
+  border-left: 4px solid #0f766e;
+  padding: 1rem 1.25rem;
+  border-radius: 4px;
+}
+
+.formula-expression {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #0f766e;
+}
+
+.formula-sub {
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+.variables-list {
+  list-style-position: inside;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: #334155;
+  font-size: 0.95rem;
+}
+
+/* Calculation Data List */
+.data-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.data-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0.9rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+
+.data-row dt {
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.data-row dd {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.result-row {
+  background-color: #f0fdfa;
+  border-color: #99f6e4;
+}
+
+.result-row dt,
+.result-row dd {
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.console-note {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+code,
+kbd {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.88em;
+  background-color: #f1f5f9;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+  .site-header {
+    padding: 1.5rem 0;
+  }
+
+  .site-header h1 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 1.15rem;
+  }
+
+  .formula-expression {
+    font-size: 1.15rem;
+  }
+
+  .data-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
+}

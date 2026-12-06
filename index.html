@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compound Interest Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Compound Interest Calculator</h1>
+      <p class="subtitle">
+        A simple JavaScript program that calculates compound interest from predefined values using arithmetic operators.
+      </p>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="section" aria-labelledby="formula-heading">
+      <h2 id="formula-heading">Compound Interest Formula</h2>
+      <div class="formula-box">
+        <p class="formula-expression">A = P(1 + r / n)<sup>nt</sup></p>
+        <p class="formula-sub">Compound Interest = A &minus; P</p>
+      </div>
+
+      <h3>Variables</h3>
+      <ul class="variables-list">
+        <li><strong>A (Amount):</strong> Final accumulated amount including interest.</li>
+        <li><strong>P (Principal):</strong> Initial amount invested or borrowed.</li>
+        <li><strong>r (Rate of Interest):</strong> Annual interest rate in decimal form.</li>
+        <li><strong>n (Compounding Frequency):</strong> Number of times interest is compounded per year.</li>
+        <li><strong>t (Time):</strong> Duration of the investment in years.</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="calculation-heading">
+      <h2 id="calculation-heading">Calculation Information</h2>
+      <p class="section-intro">
+        Predefined values and calculated results from <code>script.js</code>:
+      </p>
+
+      <dl class="data-list">
+        <div class="data-row">
+          <dt>Principal (P)</dt>
+          <dd id="display-principal">--</dd>
+        </div>
+        <div class="data-row">
+          <dt>Annual Interest Rate (r)</dt>
+          <dd id="display-rate">--</dd>
+        </div>
+        <div class="data-row">
+          <dt>Compounded Per Year (n)</dt>
+          <dd id="display-frequency">--</dd>
+        </div>
+        <div class="data-row">
+          <dt>Time Period (t)</dt>
+          <dd id="display-time">--</dd>
+        </div>
+        <div class="data-row">
+          <dt>Final Amount (A)</dt>
+          <dd id="display-amount">--</dd>
+        </div>
+        <div class="data-row result-row">
+          <dt>Compound Interest (A &minus; P)</dt>
+          <dd id="display-interest">--</dd>
+        </div>
+      </dl>
+
+      <p class="console-note">
+        Open the browser Developer Tools (<kbd>F12</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd>) and check the <strong>Console</strong> tab to view the <code>console.log()</code> output.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
